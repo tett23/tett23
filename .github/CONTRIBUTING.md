@@ -6,7 +6,7 @@
 git config core.hooksPath .githooks
 ```
 
-CIの `adr` ジョブは adr-guard v0.13.1 のactionで、コミット済みのADRの変更、ADRのステータスの行の状態遷移、ADRの参照のリンク、ADRの番号の重複を検査する（[ADR 0001](docs/adr/0001-update-adr-guard-to-v0-10-0.md)、[ADR 0009](docs/adr/0009-update-adr-guard-to-v0-13-1.md)）。
+CIの `adr` ジョブは adr-guard v0.14.0 のactionで、コミット済みのADRの変更、ADRのステータスの行の状態遷移、ADRの参照のリンク、ADRの番号の重複を検査する（[ADR 0001](docs/adr/0001-update-adr-guard-to-v0-10-0.md)、[ADR 0009](docs/adr/0009-update-adr-guard-to-v0-13-1.md)、[ADR 0010](docs/adr/0010-update-adr-guard-to-v0.14.0.md)）。
 新しいADRは、レビューを受けた後に `Status: proposed` でコミットし、次のコミットで `Status: accepted` か `Status: accepted-pending` にする。
 ADRの参照（`ADR 0001` の形）にはADRのファイルへのリンクを付ける。ほかのリポジトリのADRは、`tett23/adr-guard ADR 0019` のように書かず、リンクのテキストごと外部リンクにする。
 
